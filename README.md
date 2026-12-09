@@ -21,6 +21,8 @@ for data **after the visit**, with a stored recording ID. Tags and variables dur
 the Mouseflow code in the browser (`_mfq.push(['tag', ...])` / `['setVariable', ...]`), e.g. with the web
 template.
 
+![Template Status](https://img.shields.io/badge/Community%20Template%20Gallery%20Status-submitted-orange) ![Repo Size](https://img.shields.io/github/repo-size/mbaersch/mouseflow-api-server) ![License](https://img.shields.io/github/license/mbaersch/mouseflow-api-server)
+
 ## Setup
 
 1. In Mouseflow, create an API key under *Account settings → API keys*. The key has the rights of its user.

@@ -1,5 +1,5 @@
-homepage: "https://github.com/mbaersch/mouseflow-tag-server"
-documentation: "https://github.com/mbaersch/mouseflow-tag-server#readme"
+homepage: "https://github.com/mbaersch/mouseflow-api-server"
+documentation: "https://github.com/mbaersch/mouseflow-api-server#readme"
 versions:
   - sha: 24ed439908839da1f262f64b29abc6885bc91079
     changeNotes: Initial release.
